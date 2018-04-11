@@ -1,5 +1,5 @@
 ---
-YAML Front Matter 라는 기능인데 맨 위에 표시해주는 기능일 것 같음
+YAML Front Matter 라는 기능이 있는데 맨 위에 표시해주는 기능일 것 같음
 
 ---
 
