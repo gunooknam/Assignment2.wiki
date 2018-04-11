@@ -1,1 +1,1 @@
-* s
+:speech_balloon:
