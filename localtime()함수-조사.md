@@ -5,7 +5,7 @@
 struct tm * localtime ( const time_t * timer );
 ```
 
-[time_t](http://itguru.tistory.com/113) 값을 이용하여 지역 시간을 기준으로[ tm 구조체](http://itguru.tistory.com/109)를 초기화한다. 
+time_t]값을 이용하여 지역 시간을 기준으로 tm 구조체를 초기화한다. 
 timer 가 가리키는 [time_t](http://itguru.tistory.com/113) 형 변수의 값을 이용하여 [tm 구조체](http://itguru.tistory.com/109)의 멤버들을 초기화 한 뒤 이를 가리키는 포인터를 리턴한다. 
 
 ## 인자
