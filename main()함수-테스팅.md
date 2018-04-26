@@ -4,7 +4,7 @@
 
 ## main.c
 
-![main](C:\Users\joo\Desktop\test\main.PNG)
+![main](https://github.com/gunooknam/Assignment2/blob/master/info/test_result/main.PNG)
 
 main함수는 위와 같이 각각의 함수를 호출하는 형태로 구성되어 있으며 각각의 함수들이 제대로 동작하는지를 확인해 보았다.
 
@@ -12,7 +12,7 @@ main함수는 위와 같이 각각의 함수를 호출하는 형태로 구성되
 
 ## 파일이 없을 경우
 
-![no text1,2](C:\Users\joo\Desktop\test\no test1,test2.PNG)
+![no text1,2](https://github.com/gunooknam/Assignment2/blob/master/info/test_result/no%20test1%2Ctest2.PNG)
 
 ![no text2](C:\Users\joo\Desktop\test\notext1.PNG)
 
