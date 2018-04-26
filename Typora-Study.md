@@ -71,7 +71,7 @@ Wiki page에 올라가는 md 파일에 해당하는 Markdown 문법코드를 효
 
 [링크머할까]: https://www.google.com/
 
-[^]: 이게 각주라네
+[^]: 이게 각주
 
 
 
@@ -123,7 +123,7 @@ $인라인수식인데인라인 수식인데 1+1 = 2$
 
 
 
-[하이퍼링크라네](https://www.google.com/)
+[하이퍼링크](https://www.google.com/)
 
 
 
